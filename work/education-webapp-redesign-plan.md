@@ -22,8 +22,8 @@
 다음 검사를 2026-08-30에 오프라인으로 실행했고 성공했습니다.
 
 ```text
-python3 /Users/kimhongnyeon/.codex/skills/education-webapp-redesign/scripts/stage0_bootstrap.py \
-  --manifest /Users/kimhongnyeon/.codex/skills/education-webapp-redesign/references/stage-0-resources.json \
+python3 ~/.codex/skills/education-webapp-redesign/scripts/stage0_bootstrap.py \
+  --manifest ~/.codex/skills/education-webapp-redesign/references/stage-0-resources.json \
   --mode check --scope user --offline \
   --project-root "/Volumes/ External Drive 256G/Dev2/codex/paragraph-flow-repair-shop" \
   --report "/Volumes/ External Drive 256G/Dev2/codex/paragraph-flow-repair-shop/work/education-webapp-redesign-stage0-report.md"
